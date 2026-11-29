@@ -20,5 +20,5 @@ Nedenleri:
 | **Hedef kısmen kapanması** | Kontur küçülür veya ikiye bölünür, kutu yanlış olur. Renk alanı azaldığı için eşik altında kalabilir. | Minimum alan eşiğini düşürür, yakın konturları birleştirir (morfolojik kapama), önceki karelerdeki konumdan takip (tracking) ederdim. Derin öğrenme modeli kısmi görünen nesnelerde daha iyidir. |
 | **Görüntü bulanıklığı** | Kenarlar ve renkler bozulur, konturlar dağılır. Hızlı hareket aynı hedefi birden çok kareye yayar. | Pozlama süresini kısaltır (ışık artırarak), FPS'i yükseltir, maskeye bulanıklık azaltma ve morfolojik temizlik uygulardım. |
 
-## Nasıl fark edersim?
+## Nasıl fark ederdim?
 Yöntemin bozulduğunu, test videolarında precision ve recall değerlerini ve kaçırılan hedefleri takip ederek görürüm. Ayrıca maskede ani gürültü artışı ve hedef sayısında tutarsız dalgalanma gibi işaretlere bakarım.
