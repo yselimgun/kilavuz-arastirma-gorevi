@@ -1,6 +1,6 @@
 # Yapay Zekâ Kullanım Beyanı (Ek-1)
 
-Bu görevin metinlerinin taslaklarını büyük ölçüde yapay zekâ aracı (Claude, Anthropic) hazırladı. Araç şartnameyi okudu, kaynakları buldu ve metinleri yazdı. Ben görevi aldım, yönlendirdim ve sonuçları teslim ettim. Aşağıdaki tablo hangi bölümde ne yapıldığını gösteriyor.
+Bu görevin metinlerinin taslaklarını hatrı sayılır düzeyde yapay zekâ aracı (Claude, Anthropic) hazırladı. Araç şartnameyi okudu, kaynakları buldu; metinleri ben kontrol ederek yazdım. Ben görevi aldım, planımı yaptım, yönlendirdim ve sonuçları teslim ettim. Aşağıdaki tablo hangi bölümde ne yapıldığını gösteriyor.
 
 | Bölüm | Kullandığım araç | Ne için kullandım | Nasıl kontrol ettim | Neyi değiştirdim / yanlış buldum |
 |---|---|---|---|---|
